@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart Computer & Networking - Sales, Repair, Accessories & IT Solutions" />
+  <title>Smart Computer & Networking | IT & Hardware Solutions</title>
+
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar-wrapper" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo">
+        <i class="fa-solid fa-microchip"></i>
+        <span>Smart <span class="highlight">Computer</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#shop" class="nav-link">Shop</a></li>
+          <li><a href="#networking" class="nav-link">Networking</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta-mobile">
+          <button class="btn btn-whatsapp whatsapp-general-btn">
+            <i class="fa-brands fa-whatsapp"></i> Chat with Us
+          </button>
+        </div>
+      </nav>
+
+      <div class="nav-right">
+        <button class="btn btn-whatsapp whatsapp-general-btn desktop-only">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </button>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal-on-scroll">
+        <div class="badge"><i class="fa-solid fa-bolt"></i> Premium IT & Hardware Partner</div>
+        <h1>Smart Computer & <span class="gradient-text">Networking</span></h1>
+        <p class="hero-subtitle">Complete Computer, Laptop & Networking Solutions Under One Roof.</p>
+        <p class="hero-desc">Sales, genuine hardware, precision repairs, enterprise LAN/Wi-Fi setups, CCTV security, and comprehensive IT services tailored for home and business.</p>
+        
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary"><i class="fa-solid fa-bag-shopping"></i> Explore Products</a>
+          <button class="btn btn-secondary whatsapp-general-btn"><i class="fa-brands fa-whatsapp"></i> Contact on WhatsApp</button>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-on-scroll">
+        <div class="visual-card-glass">
+          <div class="tech-icon-orbit orbit-1"><i class="fa-solid fa-wifi"></i></div>
+          <div class="tech-icon-orbit orbit-2"><i class="fa-solid fa-server"></i></div>
+          <div class="tech-icon-orbit orbit-3"><i class="fa-solid fa-shield-halved"></i></div>
+          <img src="/images/logo.png" alt="Tech setup featuring laptops and networking gear" class="hero-main-img" />
+          <div class="floating-stat-card">
+            <i class="fa-solid fa-circle-check text-accent"></i>
+            <div>
+              <strong>100% Genuine</strong>
+              <small>Verified Hardware & Accessories</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-title-wrap text-center reveal-on-scroll">
+        <span class="sub-heading">Who We Are</span>
+        <h2>Your Trusted Technology Partner</h2>
+        <p class="section-subtext">Delivering premium hardware, expert repairs, and scalable network infrastructure.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-laptop-code card-icon"></i>
+          <h3>Sales & Custom Builds</h3>
+          <p>High-performance gaming rigs, office workstations, and certified business laptops from major brands.</p>
+        </div>
+        <div class="about-card glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-screwdriver-wrench card-icon"></i>
+          <h3>Component Repair</h3>
+          <p>Chip-level motherboard fixing, cracked screen replacements, hinge repairs, and thermal servicing.</p>
+        </div>
+        <div class="about-card glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-network-wired card-icon"></i>
+          <h3>Enterprise Networking</h3>
+          <p>Structured cabling, managed switches, mesh Wi-Fi deployments, and proactive network troubleshooting.</p>
+        </div>
+      </div>
+
+      <!-- Stats Bar with Animated Counter -->
+      <div class="stats-container glass-panel reveal-on-scroll" id="statsSection">
+        <div class="stat-box">
+          <h3 class="stat-number" data-target="500">0</h3><span class="stat-plus">+</span>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-box">
+          <h3 class="stat-number" data-target="1000">0</h3><span class="stat-plus">+</span>
+          <p>Products Available</p>
+        </div>
+        <div class="stat-box">
+          <h3 class="stat-number" data-target="8">0</h3><span class="stat-plus">+</span>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-box">
+          <h3 class="stat-number" data-target="100">0</h3><span class="stat-plus">%</span>
+          <p>Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-title-wrap text-center reveal-on-scroll">
+        <span class="sub-heading">Our Expertise</span>
+        <h2>Comprehensive IT & Hardware Services</h2>
+        <p class="section-subtext">Fast turnaround, warranty-backed parts, and on-site support.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass-panel reveal-on-scroll">
+          <div class="service-icon-box"><i class="fa-solid fa-laptop-medical"></i></div>
+          <h3>Computer & Laptop Repair</h3>
+          <p>Diagnostics, motherboard repairs, OS reinstallation, and virus removal with zero data loss.</p>
+        </div>
+        <div class="service-card glass-panel reveal-on-scroll">
+          <div class="service-icon-box"><i class="fa-solid fa-gauge-high"></i></div>
+          <h3>Performance Upgrades</h3>
+          <p>NVMe SSD installations, RAM capacity boosts, and CPU/GPU performance optimization.</p>
+        </div>
+        <div class="service-card glass-panel reveal-on-scroll">
+          <div class="service-icon-box"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3>Network Infrastructure</h3>
+          <p>Rack setups, patch panels, Gigabit switch deployment, and enterprise structured cabling.</p>
+        </div>
+        <div class="service-card glass-panel reveal-on-scroll">
+          <div class="service-icon-box"><i class="fa-solid fa-video"></i></div>
+          <h3>CCTV & Surveillance</h3>
+          <p>IP & HD camera deployment, remote mobile monitoring, NVR/DVR storage configuration.</p>
+        </div>
+        <div class="service-card glass-panel reveal-on-scroll">
+          <div class="service-icon-box"><i class="fa-solid fa-wifi"></i></div>
+          <h3>Wi-Fi & Mesh Systems</h3>
+          <p>Eliminate dead zones with long-range outdoor APs and seamless seamless dual-band mesh systems.</p>
+        </div>
+        <div class="service-card glass-panel reveal-on-scroll">
+          <div class="service-icon-box"><i class="fa-solid fa-print"></i></div>
+          <h3>Printer Services</h3>
+          <p>Laser and inkjet maintenance, network printer sharing, cartridge refilling, and roller repair.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Shop Section -->
+  <section class="section shop-section" id="shop">
+    <div class="container">
+      <div class="section-title-wrap text-center reveal-on-scroll">
+        <span class="sub-heading">Hardware & Devices</span>
+        <h2>Featured Inventory</h2>
+        <p class="section-subtext">Click any product to enquire instantly on WhatsApp with pre-filled details.</p>
+      </div>
+
+      <!-- Controls: Search & Category Filters -->
+      <div class="shop-controls reveal-on-scroll">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="productSearch" placeholder="Search laptops, routers, SSDs, switches..." />
+        </div>
+
+        <div class="category-filters" id="categoryFilters">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="laptops">Laptops</button>
+          <button class="filter-btn" data-category="computers">Computers</button>
+          <button class="filter-btn" data-category="networking">Networking</button>
+          <button class="filter-btn" data-category="storage">Storage</button>
+          <button class="filter-btn" data-category="cctv">CCTV</button>
+          <button class="filter-btn" data-category="accessories">Accessories</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state hidden" id="emptyState">
+        <i class="fa-solid fa-box-open"></i>
+        <h3>No Products Found</h3>
+        <p>Try searching for a different keyword or select another category filter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Networking Section -->
+  <section class="section networking-section" id="networking">
+    <div class="container">
+      <div class="networking-banner glass-panel reveal-on-scroll">
+        <div class="banner-text">
+          <span class="sub-heading">Enterprise & Home Networks</span>
+          <h2>Reliable, Low-Latency Networking Solutions</h2>
+          <p>From multi-floor enterprise LAN architectures to robust home Wi-Fi 6 coverage, we configure seamless connectivity with enterprise firewalls and managed routers.</p>
+          
+          <div class="network-features-list">
+            <div><i class="fa-solid fa-check"></i> Router & Firewall Configuration</div>
+            <div><i class="fa-solid fa-check"></i> Enterprise Structured Cat6/Fiber Cabling</div>
+            <div><i class="fa-solid fa-check"></i> Mesh Wi-Fi & Access Point Deployment</div>
+            <div><i class="fa-solid fa-check"></i> Dedicated IP & Bandwidth Optimization</div>
+          </div>
+
+          <button class="btn btn-whatsapp btn-large whatsapp-general-btn">
+            <i class="fa-brands fa-whatsapp"></i> Talk to a Network Engineer
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section why-choose-section">
+    <div class="container">
+      <div class="section-title-wrap text-center reveal-on-scroll">
+        <span class="sub-heading">The Smart Advantage</span>
+        <h2>Why Clients Trust Us</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-item glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-certificate"></i>
+          <h4>100% Genuine Stock</h4>
+          <p>All parts sourced with official manufacturer warranties and seal verification.</p>
+        </div>
+        <div class="feature-item glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <h4>Fast Turnaround</h4>
+          <p>Standard repairs completed within 24–48 hours to minimize your downtime.</p>
+        </div>
+        <div class="feature-item glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-hand-holding-dollar"></i>
+          <h4>Transparent Pricing</h4>
+          <p>Clear upfront quotes with no hidden diagnostics or repair charges.</p>
+        </div>
+        <div class="feature-item glass-panel reveal-on-scroll">
+          <i class="fa-solid fa-headset"></i>
+          <h4>Priority WhatsApp Support</h4>
+          <p>Direct contact with hardware technicians for quick troubleshooting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-title-wrap text-center reveal-on-scroll">
+        <span class="sub-heading">Get in Touch</span>
+        <h2>Contact Us</h2>
+        <p class="section-subtext">Visit our service center or contact us for on-site assistance.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card glass-panel reveal-on-scroll">
+          <div class="info-row">
+            <i class="fa-solid fa-location-dot info-icon"></i>
+            <div>
+              <h4>Store Location</h4>
+              <p id="contactAddress">Shop No. 12, Tech Commerce Complex, Main IT Market</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <i class="fa-solid fa-phone info-icon"></i>
+            <div>
+              <h4>Phone Support</h4>
+              <p><a href="tel:+91 8149406634" id="contactPhone">+91 8149406634</a></p>
+            </div>
+          </div>
+          <div class="info-row">
+            <i class="fa-solid fa-envelope info-icon"></i>
+            <div>
+              <h4>Email Address</h4>
+              <p><a href="mailto:smartcomputernetworking.com" id="contactEmail">smartcomputernetworking@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="info-row">
+            <i class="fa-solid fa-clock info-icon"></i>
+            <div>
+              <h4>Operating Hours</h4>
+              <p>Mon – Sat: 10:00 AM – 8:30 PM </p>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <button class="btn btn-whatsapp whatsapp-general-btn"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</button>
+            <a href="tel:+918149406634" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call Now</a>
+          </div>
+        </div>
+
+        <div class="map-container glass-panel reveal-on-scroll">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15077.531238497672!2d72.8310607!3d19.1347076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b638a1670bf7%3A0x6b245789f2a969f1!2sAndheri%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0; border-radius: 12px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Google Maps Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <a href="#home" class="brand-logo">
+          <i class="fa-solid fa-microchip"></i>
+          <span>Smart <span class="highlight">Computer</span></span>
+        </a>
+        <p class="footer-desc">Your dedicated partner for custom PC builds, laptop servicing, enterprise switches, and networking security hardware.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Company</a></li>
+          <li><a href="#services">IT Services</a></li>
+          <li><a href="#shop">Hardware Shop</a></li>
+          <li><a href="#networking">Networking</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Solutions</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Custom PC Builds</a></li>
+          <li><a href="#services">Motherboard Diagnostics</a></li>
+          <li><a href="#networking">Mesh Wi-Fi Installation</a></li>
+          <li><a href="#services">CCTV Security</a></li>
+          <li><a href="#services">Storage Recovery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get Help</h4>
+        <p class="footer-contact-item"><i class="fa-solid fa-phone"></i> +91 8149406634</p>
+        <p class="footer-contact-item"><i class="fa-solid fa-envelope"></i> smartcomputernetworking@gmail.com</p>
+        <button class="btn btn-whatsapp btn-sm whatsapp-general-btn" style="margin-top: 10px;">
+          <i class="fa-brands fa-whatsapp"></i> Quick Enquiry
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Smart Computer & Networking. All Rights Reserved. Built with modern web standards.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
